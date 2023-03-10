@@ -28,8 +28,8 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "GENERATE_SOURCEMAP=false react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && GENERATE_SOURCEMAP=false react-scripts build",
     "test": "npx cypress run",
     "cypress:open": "npx cypress open",
     "eject": "react-scripts eject",
